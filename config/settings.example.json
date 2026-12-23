@@ -1,0 +1,15 @@
+{
+  "windowHours": 48,
+  "suppressHours": 12,
+  "structuring": { "from": 700000, "to": 1000000 },
+  "fan": { "windowMinutes": 180, "counterparties": 8 },
+  "passThrough": { "windowMinutes": 120, "minAmount": 50000, "minRatio": 0.85, "maxRatio": 1.001 },
+  "cycle": {
+    "windowMinutes": 1440,
+    "minLength": 3,
+    "maxLength": 6,
+    "minHopRatio": 0.8,
+    "maxHopRatio": 1.25,
+    "searchBudget": 2000
+  }
+}
