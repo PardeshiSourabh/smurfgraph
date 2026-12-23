@@ -1,4 +1,4 @@
-import type { Frame } from "@graphanalysis/contract";
+import type { Frame } from "@smurfgraph/contract";
 import { Panel } from "@/components/ui/panel";
 import { clock, usd } from "@/lib/format";
 

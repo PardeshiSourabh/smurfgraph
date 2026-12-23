@@ -1,6 +1,8 @@
-# graphanalysis
+# smurfgraph
 
 **Spot money laundering in a stream of payments, as it happens.**
+
+*Smurfing* means splitting a large sum into many small payments to avoid attention. It is one of the patterns this project detects, and where the name comes from.
 
 Every payment links two accounts. Together the links form a graph, and laundering leaves recognisable shapes in it. This project watches that graph live, flags the shapes, and gets better each time someone says "yes, that's laundering" or "no, that's fine".
 

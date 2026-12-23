@@ -1,4 +1,4 @@
-import type { Transfer } from "@graphanalysis/contract";
+import type { Transfer } from "@smurfgraph/contract";
 
 /** FIFO with amortised O(1) eviction; `Array.shift` is O(n) on hub accounts. */
 export class Log {

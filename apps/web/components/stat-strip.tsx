@@ -1,4 +1,4 @@
-import type { Frame } from "@graphanalysis/contract";
+import type { Frame } from "@smurfgraph/contract";
 import { CircleAlert, CircleCheck, LoaderCircle } from "lucide-react";
 import { count } from "@/lib/format";
 

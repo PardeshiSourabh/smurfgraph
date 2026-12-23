@@ -1,5 +1,5 @@
-import type { Feature } from "@graphanalysis/contract";
-import { FEATURES } from "@graphanalysis/contract";
+import type { Feature } from "@smurfgraph/contract";
+import { FEATURES } from "@smurfgraph/contract";
 import { describe, expect, it } from "vitest";
 import { averagePrecision } from "../src/learn/evaluator.ts";
 import { OnlineModel, priorProbability } from "../src/learn/model.ts";

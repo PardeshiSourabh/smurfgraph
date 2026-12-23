@@ -1,5 +1,5 @@
-import type { Transfer } from "@graphanalysis/contract";
-import { FEATURES } from "@graphanalysis/contract";
+import type { Transfer } from "@smurfgraph/contract";
+import { FEATURES } from "@smurfgraph/contract";
 import { describe, expect, it } from "vitest";
 import { detect } from "../src/detect/detectors.ts";
 import { features } from "../src/detect/features.ts";

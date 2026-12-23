@@ -1,4 +1,4 @@
-import type { Pattern, Transfer } from "@graphanalysis/contract";
+import type { Pattern, Transfer } from "@smurfgraph/contract";
 import type { WindowGraph } from "../graph/window.ts";
 import type { Settings } from "../settings.ts";
 

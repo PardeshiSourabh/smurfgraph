@@ -6,7 +6,7 @@
  * Scores are prequential: an alert is scored when it opens, before it can be labelled.
  */
 import { writeFileSync } from "node:fs";
-import type { AlertDetail, Regime } from "@graphanalysis/contract";
+import type { AlertDetail, Regime } from "@smurfgraph/contract";
 import { Intelligence } from "./intelligence.ts";
 import { averagePrecision, isIllicit } from "./learn/evaluator.ts";
 import type { Outcome } from "./learn/evaluator.ts";

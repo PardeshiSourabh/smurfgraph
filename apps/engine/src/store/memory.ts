@@ -1,4 +1,4 @@
-import type { Transfer } from "@graphanalysis/contract";
+import type { Transfer } from "@smurfgraph/contract";
 import type { Batch, GraphStore, NeighbourQuery, Recovery, VerdictRecord } from "./store.ts";
 
 const CAPACITY = 200_000;

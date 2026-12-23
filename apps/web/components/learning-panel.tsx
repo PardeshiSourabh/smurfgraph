@@ -1,6 +1,6 @@
 "use client";
 
-import type { Frame, QualityPoint } from "@graphanalysis/contract";
+import type { Frame, QualityPoint } from "@smurfgraph/contract";
 import type { PointerEvent } from "react";
 import { useState } from "react";
 import { Panel } from "@/components/ui/panel";

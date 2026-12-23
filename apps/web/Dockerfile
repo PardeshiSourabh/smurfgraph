@@ -4,7 +4,7 @@ COPY package.json package-lock.json tsconfig.base.json ./
 COPY packages/contract packages/contract
 COPY apps/engine/package.json apps/engine/
 COPY apps/web apps/web
-RUN npm ci -w @graphanalysis/web -w @graphanalysis/contract --no-audit --no-fund
+RUN npm ci -w @smurfgraph/web -w @smurfgraph/contract --no-audit --no-fund
 RUN BUILD_STANDALONE=1 NEXT_TELEMETRY_DISABLED=1 npm run build
 
 FROM node:22-slim

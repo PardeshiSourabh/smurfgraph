@@ -1,5 +1,5 @@
 {
-  "name": "@graphanalysis/web",
+  "name": "@smurfgraph/web",
   "version": "0.1.0",
   "license": "MIT",
   "private": true,
@@ -11,7 +11,7 @@
     "typecheck": "next typegen && tsc -p ."
   },
   "dependencies": {
-    "@graphanalysis/contract": "*",
+    "@smurfgraph/contract": "*",
     "d3-force": "^3.0.1",
     "geist": "^1.10.0",
     "lucide-react": "^1.96.0",

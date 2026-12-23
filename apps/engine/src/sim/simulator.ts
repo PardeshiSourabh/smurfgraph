@@ -1,5 +1,5 @@
-import type { Regime, Transfer, Typology } from "@graphanalysis/contract";
-import { TYPOLOGIES } from "@graphanalysis/contract";
+import type { Regime, Transfer, Typology } from "@smurfgraph/contract";
+import { TYPOLOGIES } from "@smurfgraph/contract";
 import { Rng } from "./rng.ts";
 
 const MIN = 60_000;

@@ -1,8 +1,8 @@
 {
-  "name": "graphanalysis",
+  "name": "smurfgraph",
   "license": "MIT",
   "description": "Streaming graph engine that spots laundering patterns in payment networks and learns from every decision",
-  "repository": "github:PardeshiSourabh/graphanalysis",
+  "repository": "github:PardeshiSourabh/smurfgraph",
   "private": true,
   "type": "module",
   "engines": {
@@ -13,11 +13,11 @@
     "apps/*"
   ],
   "scripts": {
-    "dev:engine": "npm run dev -w @graphanalysis/engine",
-    "dev:web": "npm run dev -w @graphanalysis/web",
+    "dev:engine": "npm run dev -w @smurfgraph/engine",
+    "dev:web": "npm run dev -w @smurfgraph/web",
     "typecheck": "npm run typecheck --workspaces --if-present",
-    "test": "npm run test -w @graphanalysis/engine",
-    "eval": "npm run eval -w @graphanalysis/engine",
-    "build": "npm run build -w @graphanalysis/web"
+    "test": "npm run test -w @smurfgraph/engine",
+    "eval": "npm run eval -w @smurfgraph/engine",
+    "build": "npm run build -w @smurfgraph/web"
   }
 }

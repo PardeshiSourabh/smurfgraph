@@ -1,4 +1,4 @@
-import type { AlertDetail, QualityPoint } from "@graphanalysis/contract";
+import type { AlertDetail, QualityPoint } from "@smurfgraph/contract";
 
 export type Outcome = { learned: number; frozen: number; truth: boolean };
 

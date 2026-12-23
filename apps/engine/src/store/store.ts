@@ -1,4 +1,4 @@
-import type { Pattern, Reviewer, StoreStatus, TraceDirection, Transfer, Verdict } from "@graphanalysis/contract";
+import type { Pattern, Reviewer, StoreStatus, TraceDirection, Transfer, Verdict } from "@smurfgraph/contract";
 
 export type VerdictRecord = {
   id: string;

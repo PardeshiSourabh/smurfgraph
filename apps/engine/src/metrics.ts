@@ -1,4 +1,4 @@
-import type { StoreStatus } from "@graphanalysis/contract";
+import type { StoreStatus } from "@smurfgraph/contract";
 import type { Runtime } from "./runtime.ts";
 
 /** Prometheus text exposition. */
@@ -19,7 +19,7 @@ export function metrics(stats: ReturnType<Runtime["stats"]>, store: StoreStatus)
   ];
   return rows
     .map(([name, type, help, value]) => {
-      const id = `graphanalysis_${name}`;
+      const id = `smurfgraph_${name}`;
       return `# HELP ${id} ${help}\n# TYPE ${id} ${type}\n${id} ${value}\n`;
     })
     .join("");

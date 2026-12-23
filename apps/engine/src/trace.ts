@@ -1,4 +1,4 @@
-import type { Trace, TraceQuery, Transfer } from "@graphanalysis/contract";
+import type { Trace, TraceQuery, Transfer } from "@smurfgraph/contract";
 import type { GraphStore } from "./store/store.ts";
 
 const PER_HOP = 200;

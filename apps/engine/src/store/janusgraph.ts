@@ -1,4 +1,4 @@
-import type { Transfer } from "@graphanalysis/contract";
+import type { Transfer } from "@smurfgraph/contract";
 import gremlin from "gremlin";
 import type { Batch, GraphStore, NeighbourQuery, Recovery, VerdictRecord } from "./store.ts";
 

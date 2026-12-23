@@ -1,5 +1,5 @@
-import type { Pattern } from "@graphanalysis/contract";
-import { FEATURES } from "@graphanalysis/contract";
+import type { Pattern } from "@smurfgraph/contract";
+import { FEATURES } from "@smurfgraph/contract";
 import type { WindowGraph } from "../graph/window.ts";
 import type { Settings } from "../settings.ts";
 import type { Candidate } from "./detectors.ts";

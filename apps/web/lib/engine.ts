@@ -1,7 +1,7 @@
 "use client";
 
-import type { ControlRequest, InjectRequest, TraceDirection, VerdictRequest } from "@graphanalysis/contract";
-import { AlertDetail, Frame, Trace } from "@graphanalysis/contract";
+import type { ControlRequest, InjectRequest, TraceDirection, VerdictRequest } from "@smurfgraph/contract";
+import { AlertDetail, Frame, Trace } from "@smurfgraph/contract";
 import { useEffect, useState } from "react";
 import { z } from "zod";
 

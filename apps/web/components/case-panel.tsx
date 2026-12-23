@@ -1,6 +1,6 @@
 "use client";
 
-import type { AlertDetail, AlertSummary, Trace, TraceDirection, Verdict } from "@graphanalysis/contract";
+import type { AlertDetail, AlertSummary, Trace, TraceDirection, Verdict } from "@smurfgraph/contract";
 import type { ReactNode } from "react";
 import { useEffect, useState } from "react";
 import { Status } from "@/components/alert-queue";

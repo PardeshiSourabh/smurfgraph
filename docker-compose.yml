@@ -1,4 +1,4 @@
-name: graphanalysis
+name: smurfgraph
 
 services:
   janusgraph:

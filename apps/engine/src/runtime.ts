@@ -1,5 +1,5 @@
-import type { AlertQuery, AlertSummary, ControlRequest, Frame, IngestResponse, Transfer, Typology, Verdict } from "@graphanalysis/contract";
-import { FEATURES } from "@graphanalysis/contract";
+import type { AlertQuery, AlertSummary, ControlRequest, Frame, IngestResponse, Transfer, Typology, Verdict } from "@smurfgraph/contract";
+import { FEATURES } from "@smurfgraph/contract";
 import type { Config } from "./config.ts";
 import { Intelligence } from "./intelligence.ts";
 import type { Ingested } from "./intelligence.ts";

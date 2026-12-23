@@ -1,6 +1,6 @@
 "use client";
 
-import type { ControlRequest, Frame } from "@graphanalysis/contract";
+import type { ControlRequest, Frame } from "@smurfgraph/contract";
 import { Pause, Play } from "lucide-react";
 import { Button, Menu, Segmented, Switch } from "@/components/ui/controls";
 import { engine } from "@/lib/engine";

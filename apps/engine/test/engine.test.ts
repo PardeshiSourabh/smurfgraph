@@ -1,6 +1,6 @@
 import { setTimeout as sleep } from "node:timers/promises";
-import type { Transfer } from "@graphanalysis/contract";
-import { Frame, Trace } from "@graphanalysis/contract";
+import type { Transfer } from "@smurfgraph/contract";
+import { Frame, Trace } from "@smurfgraph/contract";
 import { afterEach, describe, expect, it } from "vitest";
 import { loadConfig } from "../src/config.ts";
 import { Intelligence } from "../src/intelligence.ts";
@@ -159,7 +159,7 @@ describe("HTTP", () => {
     expect(open.map((a: { id: string }) => a.id)).toContain(id);
     expect(open.map((a: { score: number }) => a.score)).toEqual(open.map((a: { score: number }) => a.score).sort().reverse());
     expect((await app.inject("/alerts?minScore=2")).statusCode).toBe(400);
-    expect((await app.inject("/metrics")).body).toMatch(/^graphanalysis_transfers_stored_total 3$/m);
+    expect((await app.inject("/metrics")).body).toMatch(/^smurfgraph_transfers_stored_total 3$/m);
     expect((await post(`/alerts/${id}/verdict`, { verdict: "confirmed" })).json()).toMatchObject({ status: "confirmed", reviewer: "analyst" });
     expect((await post(`/alerts/${id}/verdict`, { verdict: "dismissed" })).statusCode).toBe(409);
 

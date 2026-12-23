@@ -1,6 +1,6 @@
 "use client";
 
-import type { AlertSummary, Frame } from "@graphanalysis/contract";
+import type { AlertSummary, Frame } from "@smurfgraph/contract";
 import type { SimulationLinkDatum, SimulationNodeDatum } from "d3-force";
 import { forceCollide, forceLink, forceManyBody, forceSimulation, forceX, forceY } from "d3-force";
 import type { MouseEvent } from "react";

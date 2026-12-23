@@ -4,7 +4,7 @@ COPY package.json package-lock.json ./
 COPY packages/contract/package.json packages/contract/
 COPY apps/engine/package.json apps/engine/
 COPY apps/web/package.json apps/web/
-RUN npm ci --omit=dev -w @graphanalysis/engine -w @graphanalysis/contract --no-audit --no-fund
+RUN npm ci --omit=dev -w @smurfgraph/engine -w @smurfgraph/contract --no-audit --no-fund
 
 FROM node:22-slim
 ENV NODE_ENV=production HOST=0.0.0.0

@@ -1,5 +1,5 @@
-import type { AlertDetail, AlertStatus, AlertSummary, Pattern, Reviewer, Transfer, Verdict } from "@graphanalysis/contract";
-import { FEATURES } from "@graphanalysis/contract";
+import type { AlertDetail, AlertStatus, AlertSummary, Pattern, Reviewer, Transfer, Verdict } from "@smurfgraph/contract";
+import { FEATURES } from "@smurfgraph/contract";
 import { detect } from "./detect/detectors.ts";
 import type { Candidate } from "./detect/detectors.ts";
 import { accountsOf, features } from "./detect/features.ts";

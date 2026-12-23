@@ -1,4 +1,4 @@
-import type { Transfer } from "@graphanalysis/contract";
+import type { Transfer } from "@smurfgraph/contract";
 
 let seq = 0;
 export const tx = (src: string, dst: string, amount: number, ts: number): Transfer => ({

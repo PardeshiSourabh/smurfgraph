@@ -10,5 +10,5 @@ export function proxy(request: NextRequest): NextResponse {
   if (!password) return NextResponse.next();
   const expected = `Basic ${Buffer.from(`${process.env.DASHBOARD_USER || "analyst"}:${password}`).toString("base64")}`;
   if (timingSafeEqual(digest(request.headers.get("authorization") ?? ""), digest(expected))) return NextResponse.next();
-  return new NextResponse("Sign in to continue", { status: 401, headers: { "www-authenticate": 'Basic realm="graphanalysis"' } });
+  return new NextResponse("Sign in to continue", { status: 401, headers: { "www-authenticate": 'Basic realm="smurfgraph"' } });
 }

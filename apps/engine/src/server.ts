@@ -1,6 +1,6 @@
 import { createHash, timingSafeEqual } from "node:crypto";
 import type { ServerResponse } from "node:http";
-import { AlertQuery, ControlRequest, IngestRequest, InjectRequest, TraceQuery, VerdictRequest } from "@graphanalysis/contract";
+import { AlertQuery, ControlRequest, IngestRequest, InjectRequest, TraceQuery, VerdictRequest } from "@smurfgraph/contract";
 import Fastify from "fastify";
 import { z } from "zod";
 import type { Config } from "./config.ts";

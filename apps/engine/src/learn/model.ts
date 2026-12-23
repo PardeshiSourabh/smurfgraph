@@ -1,5 +1,5 @@
-import type { Feature } from "@graphanalysis/contract";
-import { FEATURES } from "@graphanalysis/contract";
+import type { Feature } from "@smurfgraph/contract";
+import { FEATURES } from "@smurfgraph/contract";
 
 /**
  * Hand-set starting point: what a rules analyst would write before seeing any labels.

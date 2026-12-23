@@ -1,4 +1,4 @@
-import type { Feature, Pattern, Typology } from "@graphanalysis/contract";
+import type { Feature, Pattern, Typology } from "@smurfgraph/contract";
 
 const compactUsd = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", notation: "compact", maximumFractionDigits: 1 });
 const fullUsd = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" });

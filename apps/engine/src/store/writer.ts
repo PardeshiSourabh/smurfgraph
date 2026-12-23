@@ -1,5 +1,5 @@
 import { setTimeout as sleep } from "node:timers/promises";
-import type { StoreStatus, Transfer } from "@graphanalysis/contract";
+import type { StoreStatus, Transfer } from "@smurfgraph/contract";
 import type { GraphStore, Recovery, VerdictRecord } from "./store.ts";
 
 const BATCH = 500;

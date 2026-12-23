@@ -1,6 +1,6 @@
 "use client";
 
-import type { AlertSummary } from "@graphanalysis/contract";
+import type { AlertSummary } from "@smurfgraph/contract";
 import { CircleCheck, CircleSlash } from "lucide-react";
 import { useState } from "react";
 import { Segmented } from "@/components/ui/controls";
