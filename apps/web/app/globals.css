@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-plane: var(--plane);
+  --color-surface: var(--surface);
+  --color-raised: var(--raised);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-learned: var(--learned);
+  --color-frozen: var(--frozen);
+  --color-raises: var(--raises);
+  --color-lowers: var(--lowers);
+  --color-good: var(--good);
+  --color-warning: var(--warning);
+  --color-critical: var(--critical);
+  --font-sans: var(--font-geist-sans), system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+}
+
+/* Declared per scheme instead of with light-dark(), so the canvas can read resolved values. */
+:root {
+  color-scheme: light dark;
+  --plane: #f3f4f5;
+  --surface: #ffffff;
+  --raised: #eceef0;
+  --line: #dfe2e5;
+  --ink: #16181b;
+  --muted: #5b626a;
+  --learned: #257de0;
+  --frozen: #f47230;
+  --raises: #ec4647;
+  --lowers: #257de0;
+  --good: #008a17;
+  --warning: #a86a00;
+  --critical: #c92f30;
+  --risk-0: #c3c9cf;
+  --risk-1: #9dc8f7;
+  --risk-2: #519ced;
+  --risk-3: #1b64be;
+  --risk-4: #0e3d7e;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --plane: #08090a;
+    --surface: #101214;
+    --raised: #1a1d20;
+    --line: #25292d;
+    --ink: #eceef0;
+    --muted: #949ca5;
+    --learned: #338ced;
+    --frozen: #e76624;
+    --raises: #eb6263;
+    --lowers: #338ced;
+    --good: #0aac23;
+    --warning: #fbb315;
+    --critical: #f05a5b;
+    --risk-0: #3a4047;
+    --risk-1: #1757ac;
+    --risk-2: #2370cd;
+    --risk-3: #6aabf1;
+    --risk-4: #cce3fd;
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-plane text-ink text-[13px] leading-5 antialiased;
+  }
+  :focus-visible {
+    @apply outline-learned outline-2 outline-offset-1;
+  }
+  button:not(:disabled),
+  [role="menuitem"] {
+    cursor: pointer;
+  }
+}
+
+/* Only paint properties are ever animated, so switching motion off cannot move layout. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    transition-duration: 0s !important;
+    animation-duration: 0s !important;
+  }
+}
