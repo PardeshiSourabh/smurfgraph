@@ -1,0 +1,23 @@
+{
+  "name": "graphanalysis",
+  "license": "MIT",
+  "description": "Streaming graph engine that spots laundering patterns in payment networks and learns from every decision",
+  "repository": "github:PardeshiSourabh/graphanalysis",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:engine": "npm run dev -w @graphanalysis/engine",
+    "dev:web": "npm run dev -w @graphanalysis/web",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm run test -w @graphanalysis/engine",
+    "eval": "npm run eval -w @graphanalysis/engine",
+    "build": "npm run build -w @graphanalysis/web"
+  }
+}

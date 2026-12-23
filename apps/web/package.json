@@ -1,0 +1,33 @@
+{
+  "name": "@graphanalysis/web",
+  "version": "0.1.0",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "next typegen && tsc -p ."
+  },
+  "dependencies": {
+    "@graphanalysis/contract": "*",
+    "d3-force": "^3.0.1",
+    "geist": "^1.10.0",
+    "lucide-react": "^1.96.0",
+    "next": "^16.5.3",
+    "radix-ui": "^1.9.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/d3-force": "^3.0.10",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2"
+  }
+}
