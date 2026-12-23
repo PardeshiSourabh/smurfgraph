@@ -1,0 +1,43 @@
+name: graphanalysis
+
+services:
+  janusgraph:
+    image: janusgraph/janusgraph:1.2.0
+    volumes:
+      - janusgraph:/var/lib/janusgraph
+    restart: unless-stopped
+
+  engine:
+    build: { context: ., dockerfile: apps/engine/Dockerfile }
+    environment:
+      JANUSGRAPH_URL: ${JANUSGRAPH_URL:-ws://janusgraph:8182/gremlin}
+      SOURCE: ${SOURCE:-}
+      SEED: ${SEED:-}
+      ENGINE_TOKEN: ${ENGINE_TOKEN:-}
+      SETTINGS_FILE: ${SETTINGS_FILE:-}
+    volumes:
+      - ./config:/config:ro
+    # The engine retries until JanusGraph answers, so start order does not matter.
+    depends_on: [janusgraph]
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:4000/healthz').then(r => process.exit(r.ok ? 0 : 1), () => process.exit(1))"]
+      interval: 10s
+      timeout: 5s
+      start_period: 90s
+    # Time to flush the write queue on shutdown.
+    stop_grace_period: 30s
+    restart: unless-stopped
+
+  web:
+    build: { context: ., dockerfile: apps/web/Dockerfile }
+    environment:
+      ENGINE_URL: http://engine:4000/
+      ENGINE_TOKEN: ${ENGINE_TOKEN:-}
+      DASHBOARD_USER: ${DASHBOARD_USER:-}
+      DASHBOARD_PASSWORD: ${DASHBOARD_PASSWORD:-}
+    ports: ["${DASHBOARD_BIND:-127.0.0.1:3000}:3000"]
+    depends_on: [engine]
+    restart: unless-stopped
+
+volumes:
+  janusgraph:
